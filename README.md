@@ -20,7 +20,7 @@ CPU-монета на RandomX. Fair launch: ноль premine, ноль dev fee.
 
 ## Testnet
 
-Testnet уже поднят. Бинарники (нода, кошелёk) появятся в [Releases](https://github.com/kalmarovkalmar0-lgtm/cognitive-coin/releases) — следи за обновлениями.
+Testnet уже поднят. Бинарники (нода, кошелёk) появятся в **Releases** — следи за обновлениями.
 
 **Как подключиться к майнингу:** [docs/mining.md](docs/mining.md)
 

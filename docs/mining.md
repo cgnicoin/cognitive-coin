@@ -2,7 +2,7 @@
 
 ## 1. Кошелёk
 
-Скачай `cgni-wallet-cli` из [Releases](https://github.com/kalmarovkalmar0-lgtm/cognitive-coin/releases) (или собери сам — см. README).
+Скачай `cgni-wallet-cli` из **Releases** (или собери сам — см. README).
 
 Testnet:
 
