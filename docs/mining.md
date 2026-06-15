@@ -1,38 +1,36 @@
-# Майнинг CGNI
+# Майнинг CGNI (testnet)
 
-## 1. Кошелёk
+## Пул
 
-Скачай `cgni-wallet-cli` из **Releases** (или собери сам — см. README).
+| | |
+|---|---|
+| **Stratum** | `cgnicoin.com:3333` |
+| **Статистика** | https://cgnicoin.com |
+| **Алгоритм** | RandomX (`rx/0`) |
 
-Testnet:
+```bash
+./xmrig -a rx/0 -o cgnicoin.com:3333 -u ТВОЙ_АДРЕС.риг -p x
+```
+
+Windows: [XMRig](https://github.com/xmrig/xmrig/releases) — те же параметры.
+
+## Кошелёk
+
+Скачай `cgni-wallet-cli` из **Releases** (или собери — README).
 
 ```bash
 ./cgni-wallet-cli --testnet
-# create — запиши seed на бумагу, никому не показывай
-# address — это твой адрес для выплат
+# create → seed на бумагу, никому не показывай
 ```
 
-## 2. Пул (проще всего)
+## Solo
 
-Адрес пула и seed node — в описании последнего Release или в Issues (раздел testnet).
-
-```bash
-./xmrig -a rx/0 -o POOL_HOST:3333 -u ТВОЙ_АДРЕС.имя_рига -p x
-```
-
-Windows: [XMRig](https://github.com/xmrig/xmrig/releases), тот же `-a rx/0`.
-
-## 3. Solo
-
-Нужна своя нода (`cgnid --testnet`), синхронизация с seed node, потом:
+Нужна своя нода (`cgnid --testnet`) и sync с seed. Seed: `seed.cgnicoin.com:29777` (если поднят) или см. Release.
 
 ```bash
 ./cgnid --testnet --start-mining ТВОЙ_АДРЕС --mining-threads N
 ```
 
-Или XMRig на localhost RPC — для продвинутых.
+## Testnet
 
-## 4. Что ожидать
-
-- Награда за блок на testnet такая же по правилам (50 CGNI), но монеты testnet не имеют цены
-- Mainnet — отдельная сеть, отдельный старт
+Монеты testnet не имеют цены. Mainnet — отдельный старт, дата заранее.

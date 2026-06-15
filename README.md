@@ -20,9 +20,11 @@ CPU-монета на RandomX. Fair launch: ноль premine, ноль dev fee.
 
 ## Testnet
 
-Testnet уже поднят. Бинарники (нода, кошелёk) появятся в **Releases** — следи за обновлениями.
+Testnet открыт. Пул и статистика: **https://cgnicoin.com**
 
-**Как подключиться к майнингу:** [docs/mining.md](docs/mining.md)
+Майнинг (Stratum): `cgnicoin.com:3333` — см. [docs/mining.md](docs/mining.md)
+
+Бинарники (нода, кошелёk) — в **Releases**, когда выложим.
 
 ## Сборка из исходников
 
@@ -40,8 +42,8 @@ bash ../scripts/build-coin-core.sh
 ## Статус
 
 - Testnet — открыт
+- Пул — [cgnicoin.com](https://cgnicoin.com)
 - Mainnet — дата будет объявлена заранее
-- Сайта нет — всё здесь, на GitHub
 
 ## Лицензия
 

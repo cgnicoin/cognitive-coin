@@ -27,7 +27,9 @@ ufw allow 22/tcp comment SSH
 ufw allow 19777/tcp comment CGNI-P2P-mainnet
 ufw allow 29777/tcp comment CGNI-P2P-testnet
 ufw allow 3333/tcp comment CGNI-pool-stratum
-ufw allow 8080/tcp comment CGNI-explorer
+ufw allow 80/tcp comment HTTP-letsencrypt
+ufw allow 443/tcp comment HTTPS
+ufw allow 8080/tcp comment CGNI-pool-local
 # RPC 19778 intentionally NOT exposed
 echo "y" | ufw enable
 ufw status verbose

@@ -24,6 +24,8 @@ scripts/remote_exec.py
 scripts/remote.py
 scripts/upload_scripts.py
 scripts/push_github.py
+scripts/scrub_github.py
+scripts/migrate_github.py
 scripts/cgni_secrets.py
 scripts/run_bootstrap.py
 
