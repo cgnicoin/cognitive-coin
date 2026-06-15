@@ -1,0 +1,32 @@
+# Секреты и локальная разработка — не пушить
+secrets/
+*.local
+.env
+.env.*
+
+# Внутренние планы (только на твоём ПК)
+internal/
+
+# Cursor / AI
+.cursor/
+
+# Сборка
+coin-core/
+coin-core/build/
+**/blockchain/
+
+# Python
+__pycache__/
+*.pyc
+
+# Локальные скрипты управления VPS
+scripts/remote_exec.py
+scripts/remote.py
+scripts/upload_scripts.py
+scripts/push_github.py
+scripts/cgni_secrets.py
+scripts/run_bootstrap.py
+
+# Конфиги с реальными адресами
+pool/config/*.conf
+!pool/config/.gitkeep

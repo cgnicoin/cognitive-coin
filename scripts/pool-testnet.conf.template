@@ -1,0 +1,16 @@
+pool-listen = 0.0.0.0
+pool-port = 3333
+webui-listen = 0.0.0.0
+webui-port = 8080
+rpc-host = 127.0.0.1
+rpc-port = 29778
+wallet-rpc-host = 127.0.0.1
+wallet-rpc-port = 29779
+pool-wallet = POOL_WALLET_ADDRESS
+pool-fee = 0.01
+payment-threshold = 0.01
+log-level = 3
+log-file = /var/log/cgni/pool.log
+data-dir = /var/lib/cgni/pool
+forked = 1
+pool-start-diff = 1000
