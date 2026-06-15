@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CGNI — кошелёk</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.55; color: #1a1a1a; background: #f6f7f9; }
+    h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+    .tag { color: #555; margin-bottom: 1.5rem; }
+    .card { background: #fff; border-radius: 10px; padding: 1.25rem 1.5rem; margin: 1rem 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: .65rem 1.2rem; border-radius: 8px; font-weight: 600; margin: .35rem .5rem .35rem 0; }
+    .btn.secondary { background: #374151; }
+    ol { padding-left: 1.2rem; }
+    li { margin: .5rem 0; }
+    code { background: #eef1f5; padding: .15rem .4rem; border-radius: 4px; font-size: .92em; }
+    .warn { background: #fff8e6; border-left: 4px solid #eab308; padding: .75rem 1rem; margin: 1rem 0; font-size: .95rem; }
+    footer { margin-top: 2rem; font-size: .85rem; color: #666; }
+    footer a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>CGNI Wallet</h1>
+  <p class="tag">Testnet · Cognitive · RandomX · fair launch</p>
+
+  <div class="card">
+    <h2>Скачать</h2>
+    <p>Официальный CLI-кошелёk CGNI (testnet).</p>
+    <a class="btn" href="https://github.com/cgnicoin/cognitive-coin/releases/download/v0.1.0-testnet/cgni-testnet-linux-amd64.tar.gz">Linux</a>
+    <a class="btn" href="https://github.com/cgnicoin/cognitive-coin/releases/download/v0.1.1-testnet/cgni-wallet-win64.zip">Windows</a>
+    <a class="btn secondary" href="https://github.com/cgnicoin/cognitive-coin/releases">Все релизы</a>
+  </div>
+
+  <div class="card">
+    <h2>Windows — создать кошелёk</h2>
+    <ol>
+      <li>Скачай <strong>cgni-wallet-win64.zip</strong>, распакуй в папку.</li>
+      <li>Запусти <code>create-wallet.bat</code>.</li>
+      <li>Придумай пароль. Запиши <strong>25 слов (seed)</strong> на бумагу.</li>
+      <li>Адрес начинается с <code>cm4i...</code> — его укажешь в майнере.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Linux</h2>
+    <ol>
+      <li>Распакуй архив: <code>tar xzf cgni-testnet-linux-amd64.tar.gz</code></li>
+      <li><code>./cgni-wallet-cli --testnet --generate-new-wallet mywallet --password 'пароль' --mnemonic-language English</code></li>
+      <li><code>./cgni-wallet-cli --testnet --wallet-file mywallet --password 'пароль' --command address</code></li>
+    </ol>
+  </div>
+
+  <div class="warn">
+    Seed и пароль — только у тебя. Не отправляй их никому. Testnet-монеты не продаются.
+  </div>
+
+  <div class="card">
+    <h2>Дальше</h2>
+    <p>Майнинг через пул: <code>cgnicoin.com:3333</code></p>
+    <a class="btn" href="https://cgnicoin.com">Статистика пула</a>
+    <a class="btn secondary" href="https://github.com/cgnicoin/cognitive-coin/blob/main/docs/mining-windows.md">Майнинг Windows</a>
+  </div>
+
+  <footer>
+    <a href="https://github.com/cgnicoin/cognitive-coin">GitHub</a> · CGNI testnet
+  </footer>
+</body>
+</html>

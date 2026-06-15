@@ -20,13 +20,11 @@ CPU-монета на RandomX. Fair launch: ноль premine, ноль dev fee.
 
 ## Testnet
 
-Testnet открыт. Пул: **https://cgnicoin.com** · Stratum: `cgnicoin.com:3333`
-
 | | |
 |---|---|
-| Кошелёk (Windows) | [docs/wallet-windows.md](docs/wallet-windows.md) |
-| Майнинг (Windows) | [docs/mining-windows.md](docs/mining-windows.md) |
-| Бинарники Linux | [Releases](https://github.com/cgnicoin/cognitive-coin/releases) |
+| **Кошелёk** | https://cgnicoin.com/wallet |
+| **Пул / статистика** | https://cgnicoin.com |
+| **Stratum** | `cgnicoin.com:3333` |
 
 ## Сборка из исходников
 
